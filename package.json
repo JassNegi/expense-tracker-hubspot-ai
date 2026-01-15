@@ -1,0 +1,26 @@
+{
+  "name": "expense-tracker-hubspot-ai",
+  "version": "1.0.0",
+  "description": "Expense Tracker with HubSpot CRM integration and AI agent capabilities",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && nodemon index.js",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "expense-tracker",
+    "hubspot",
+    "ai",
+    "crm",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}
